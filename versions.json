@@ -1,5 +1,20 @@
 [
   {
+    "version": "1.3.0",
+    "buildNumber": 7,
+    "releaseTarget": "android",
+    "releaseDate": "2026-12-25",
+    "downloadUrl": "https://github.com/Hoangbui000/gspend-updates/releases/download/v1.3.0/GSpend-v1.3.0.apk",
+    "apkSizeBytes": 1490462,
+    "sha256": "be75bf3f5676a9d1a71531985d62b8d62281695eebe7524905d88164d181bf82",
+    "releaseNotes": [
+      "Mở Báo cáo để xem thu, chi và chênh lệch theo ngày, tuần, tháng hoặc năm. So sánh với kỳ liền trước và xem chi theo danh mục.",
+      "Trong Tổng quan, chọn Tiết kiệm để đặt mục tiêu, ghi từng lần góp và theo dõi tiến độ.",
+      "Chọn Vay nợ để quản lý riêng khoản đi vay và cho vay. Ghi trả nợ hoặc thu nợ một phần, xem lịch sử và số còn lại.",
+      "Tiết kiệm và vay nợ được theo dõi riêng, không thay đổi số dư ví, ngân sách hoặc báo cáo thu chi."
+    ]
+  },
+  {
     "version": "1.2.0",
     "buildNumber": 6,
     "releaseTarget": "android",
