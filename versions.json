@@ -1,5 +1,21 @@
 [
   {
+    "version": "1.5.1",
+    "buildNumber": 10,
+    "releaseTarget": "android",
+    "releaseDate": "2026-12-25",
+    "downloadUrl": "https://github.com/Hoangbui000/gspend-updates/releases/download/v1.5.1/GSpend-v1.5.1.apk",
+    "apkSizeBytes": 2167005,
+    "sha256": "202c63f1ee936ee28893b77c8e53afe0e5b4a1dc9b41536b38ce2e3e6a1acf7c",
+    "releaseNotes": [
+      "Chọn ngày trước, nối nhanh số 0, đọc số tiền theo ngàn, triệu, tỷ VND. Chọn tiền mặt hoặc chuyển khoản và đính kèm ảnh vào ghi chú.",
+      "Lịch rộng hơn, thêm và xóa thu chi theo ngày. Bỏ tạo chuyển ví và giữ lịch sử cũ.",
+      "Nhấn giữ và kéo thả danh mục. Có 20 biểu tượng và 12 màu khi tạo danh mục.",
+      "Biểu đồ cột xanh thu, đỏ chi. Thêm biểu đồ đường và so sánh các kỳ trong Báo cáo.",
+      "Hẹn ngày giờ nhắc góp tiền riêng cho từng mục tiêu tiết kiệm."
+    ]
+  },
+  {
     "version": "1.5.0",
     "buildNumber": 9,
     "releaseTarget": "android",
