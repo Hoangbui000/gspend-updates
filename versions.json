@@ -1,0 +1,14 @@
+[
+  {
+    "version": "1.0.1",
+    "buildNumber": 3,
+    "releaseTarget": "android",
+    "releaseDate": "2026-12-25",
+    "downloadUrl": "https://github.com/Hoangbui000/gspend-updates/releases/download/v1.0.1/GSpend-v1.0.1.apk",
+    "sha256": "1b05e963035aa71e5d9fbb6f02b7ad4b081962c3f72960023ede231d75352274",
+    "releaseNotes": [
+      "GSpend tự kiểm tra bản mới trên GitHub khi đăng nhập, không cần nhập URL.",
+      "Trong Tài khoản, bạn có thể kiểm tra ngay, tắt cập nhật hoặc khôi phục nguồn mặc định. Các cài đặt và giao dịch trên máy được giữ nguyên khi nâng cấp."
+    ]
+  }
+]
