@@ -1,5 +1,19 @@
 [
   {
+    "version": "1.5.0",
+    "buildNumber": 9,
+    "releaseTarget": "android",
+    "releaseDate": "2026-12-25",
+    "downloadUrl": "https://github.com/Hoangbui000/gspend-updates/releases/download/v1.5.0/GSpend-v1.5.0.apk",
+    "apkSizeBytes": 2134237,
+    "sha256": "15adb94e29dfd0d16a57cc18f105a2b3ef75fa812b66cab594add5c4374439fc",
+    "releaseNotes": [
+      "Tự ghi thu chi theo ngày, tuần, tháng hoặc năm. Xem và dừng lịch trong Cá nhân.",
+      "Thêm tiện ích tổng tài sản trên màn hình chính, tự ẩn khi khóa sổ hoặc ẩn số dư.",
+      "Tùy chọn thông báo nhắc ghi sổ hằng ngày. Tệp sao lưu giữ cả lịch định kỳ và kỳ tiếp theo."
+    ]
+  },
+  {
     "version": "1.4.0",
     "buildNumber": 8,
     "releaseTarget": "android",
