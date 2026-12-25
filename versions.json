@@ -1,5 +1,19 @@
 [
   {
+    "version": "1.0.2",
+    "buildNumber": 4,
+    "releaseTarget": "android",
+    "releaseDate": "2026-12-25",
+    "downloadUrl": "https://github.com/Hoangbui000/gspend-updates/releases/download/v1.0.2/GSpend-v1.0.2.apk",
+    "apkSizeBytes": 1408542,
+    "sha256": "69e501b09cca9ab2d340a1207309e510a9f1410ad6a10472e3521472cbb7b52f",
+    "releaseNotes": [
+      "GSpend ghi nhớ tài khoản sau khi đăng ký hoặc đăng nhập. Khi mở lại, bạn sẽ vào đúng sổ thu chi kể cả khi không có mạng.",
+      "Logo ví vàng và giao diện mới với tông vàng, nâu và kem.",
+      "Khi nâng cấp từ 1.0.1, hãy cài đè để giữ dữ liệu và đăng nhập một lần. Chọn Tài khoản → Đăng xuất khi muốn thoát tài khoản."
+    ]
+  },
+  {
     "version": "1.0.1",
     "buildNumber": 3,
     "releaseTarget": "android",
