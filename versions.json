@@ -1,5 +1,19 @@
 [
   {
+    "version": "1.4.0",
+    "buildNumber": 8,
+    "releaseTarget": "android",
+    "releaseDate": "2026-12-25",
+    "downloadUrl": "https://github.com/Hoangbui000/gspend-updates/releases/download/v1.4.0/GSpend-v1.4.0.apk",
+    "apkSizeBytes": 2131453,
+    "sha256": "29d90e296a24aee396baf905131d9f45dcef519e87b8065a9fa5de943f5ff464",
+    "releaseNotes": [
+      "Sao lưu và khôi phục từng sổ bằng tệp JSON. Có thể chọn Google Drive nếu có trong trình chọn tệp Android.",
+      "Xuất lịch sử giao dịch ra Excel (.xlsx).",
+      "Khóa sổ bằng vân tay hoặc mã khóa thiết bị mà vẫn giữ đăng nhập. Thêm giao diện đen vàng trong Cá nhân."
+    ]
+  },
+  {
     "version": "1.3.0",
     "buildNumber": 7,
     "releaseTarget": "android",
