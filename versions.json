@@ -1,5 +1,19 @@
 [
   {
+    "version": "1.2.0",
+    "buildNumber": 6,
+    "releaseTarget": "android",
+    "releaseDate": "2026-12-25",
+    "downloadUrl": "https://github.com/Hoangbui000/gspend-updates/releases/download/v1.2.0/GSpend-v1.2.0.apk",
+    "apkSizeBytes": 1457694,
+    "sha256": "b8efc9a4d22f276263415eefea040fc9e2080c419a07044c696b937d1189946f",
+    "releaseNotes": [
+      "Đặt ngân sách theo tháng và danh mục. Theo dõi tiến độ và xem cảnh báo trong ứng dụng từ 80% hạn mức.",
+      "Chọn ngày trên lịch để xem thu chi hoặc ghi giao dịch. Tìm trong toàn bộ sổ theo thời gian, số tiền, danh mục và ghi chú.",
+      "Tạo danh mục thu hoặc chi với màu và biểu tượng riêng. Thanh điều hướng mới có Tổng quan, Lịch, nút thêm, Báo cáo và Cá nhân."
+    ]
+  },
+  {
     "version": "1.1.0",
     "buildNumber": 5,
     "releaseTarget": "android",
