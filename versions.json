@@ -1,5 +1,20 @@
 [
   {
+    "version": "1.1.0",
+    "buildNumber": 5,
+    "releaseTarget": "android",
+    "releaseDate": "2026-12-25",
+    "downloadUrl": "https://github.com/Hoangbui000/gspend-updates/releases/download/v1.1.0/GSpend-v1.1.0.apk",
+    "apkSizeBytes": 1424926,
+    "sha256": "94be224e4b96062877a72e08eb5dd6773d4799e53681b4b84e5ecaa4fe8ad53f",
+    "releaseNotes": [
+      "Tạo nhiều ví và chọn ví khi ghi thu chi. Chạm thẻ ví để sửa tên hoặc số dư ban đầu.",
+      "Ghi lại các lần chuyển tiền giữa hai ví mà không làm tăng tổng thu chi. GSpend chỉ ghi sổ, không chuyển tiền thật.",
+      "Trang chủ hiển thị tổng tài sản có thể ẩn, số dư từng ví, biểu đồ chi 7 ngày và tổng thu chi theo tháng.",
+      "Khi nâng cấp, giao dịch cũ được giữ trong ví Tiền mặt với số dư ban đầu 0 ₫. Hãy nhập số tiền có trước giao dịch đầu tiên để tính đúng số dư."
+    ]
+  },
+  {
     "version": "1.0.2",
     "buildNumber": 4,
     "releaseTarget": "android",
