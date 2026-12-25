@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="37 3 228 159">
+  <path fill="#27776a" d="M54,100C45,52 95,12 146,17C218,19 262,50 245,110Q234,151 154,152Q66,153 54,100"/>
+  <path fill="#052f2b" d="M41,146a108,8 0,1 0,216 0a108,8 0,1 0,-216 0"/>
+  <path fill="#062e2b" d="M80,70Q80,58 95,55L191,36Q205,34 205,47V126H80Z"/>
+  <g transform="rotate(-24 146 74)">
+  <path fill="#4DC694" stroke="#073F39" stroke-width="2.6" d="M111,16H182Q185,16 185,19V94H108V19Q108,16 111,16"/>
+  <path fill="none" stroke="#0C775F" stroke-width="2" d="M115,77V32Q125,32 125,23H169Q169,32 178,32V78"/>
+  <path fill="#B3F6D3" d="M147,34a17,17 0,1 0,0.01 0"/>
+  </g>
+  <g transform="rotate(13 172 69)">
+  <path fill="#FFFFFF" stroke="#073F39" stroke-width="2.6" stroke-linejoin="round" d="M144,17l7,6 7,-6 7,6 7,-6 7,6 7,-6 7,6 7,-6V84H144Z"/>
+  <path fill="none" stroke="#72B6AA" stroke-width="3.5" stroke-linecap="round" d="M154,35h17M184,35h6M154,45h12M184,45h6M154,55h22M184,55h6"/>
+  </g>
+  <path fill="#10a585" stroke="#073F39" stroke-width="3" d="M80,67Q81,75 96,75H199Q213,75 213,88V131Q213,145 199,145H95Q80,145 80,131Z"/>
+  <path fill="none" stroke="#65C5AD" stroke-width="2.2" stroke-linecap="round" d="M92,83H197M91,132Q92,137 99,137H197"/>
+  <path fill="#062e2b" d="M185,98H216V126H185A14,14 0,0 1,185 98"/>
+  <path fill="#FFBC5A" stroke="#073F39" stroke-width="2.5" d="M185,94H215Q220,94 220,99V115Q220,120 215,120H185A13,13 0,0 1,185 94"/>
+  <path fill="#062e2b" d="M186,102a5,5 0,1 0,0.01 0"/>
+  <path fill="#FFB74F" stroke="#073F39" stroke-width="2.5" d="M76,98a24,24 0,1 0,0.01 0"/>
+  <path fill="none" stroke="#FFF3B4" stroke-width="3" d="M76,104a18,18 0,1 0,0.01 0"/>
+  <path fill="none" stroke="#073F39" stroke-width="3" stroke-linecap="round" d="M81,113V128M77,115H84M81,123A5,5 0,1 0,71 123A5,5 0,1 0,81 123M71,132H81"/>
+  <path fill="#FFB74F" stroke="#073F39" stroke-width="2.4" d="M224,129h26a4,4 0,0 1,0 8h-26a4,4 0,0 1,0 -8M220,137h26a4,4 0,0 1,0 8h-26a4,4 0,0 1,0 -8"/>
+  <path fill="#FFB74F" d="M239,39Q241,52 252,53Q241,55 239,68Q237,55 226,53Q237,52 239,39M56,55Q58,62 65,65Q58,66 56,75Q53,66 47,65Q53,63 56,55"/>
+  <path fill="none" stroke="#9ae4ca" stroke-width="3.5" stroke-linecap="round" d="M251,95l9,-3M246,84l5,-7M68,42l-6,-6M79,36l-1,-8"/>
+</svg>
