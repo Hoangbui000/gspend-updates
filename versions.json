@@ -1,5 +1,19 @@
 [
   {
+    "version": "1.5.2",
+    "buildNumber": 11,
+    "releaseTarget": "android",
+    "releaseDate": "2026-12-26",
+    "downloadUrl": "https://github.com/Hoangbui000/gspend-updates/releases/download/v1.5.2/GSpend-v1.5.2.apk",
+    "apkSizeBytes": 2167005,
+    "sha256": "f788399d5ee5afe7b8319b5a8115d3c3b6b81fc7a97035f9f1ebc8ed21760235",
+    "releaseNotes": [
+      "Mỗi tài khoản chỉ có một ví. Bỏ nút Thêm ví và phần chọn ví khi ghi thu chi.",
+      "Sửa số dư ban đầu bằng nút bút chì trên thẻ Số dư hiện tại. Tiền mặt và Chuyển khoản dùng chung số dư.",
+      "Khi nâng cấp hoặc khôi phục, GSpend cộng số dư ban đầu của các ví cũ, giữ lịch sử giao dịch và lịch định kỳ. Chuyển tiền nội bộ không làm thay đổi tổng số dư."
+    ]
+  },
+  {
     "version": "1.5.1",
     "buildNumber": 10,
     "releaseTarget": "android",
