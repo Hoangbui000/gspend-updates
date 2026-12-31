@@ -1,5 +1,18 @@
 [
   {
+    "version": "1.5.3",
+    "buildNumber": 12,
+    "releaseTarget": "android",
+    "releaseDate": "2026-12-31",
+    "downloadUrl": "https://github.com/Hoangbui000/gspend-updates/releases/download/v1.5.3/GSpend-v1.5.3.apk",
+    "apkSizeBytes": 2184713,
+    "sha256": "3f1ba821ab8ad3d0e0ca4d3c47c66bebd23bf3f9a5b0cda41776d39750930174",
+    "releaseNotes": [
+      "Cập nhật logo chữ G và ví vàng đồng bộ với các ứng dụng G khác.",
+      "Căn giữa biểu tượng trên màn hình chính và bỏ tên GSpend trong ảnh để không lặp với nhãn ứng dụng. Logo mới cũng xuất hiện trong ứng dụng, trên widget và trang tải."
+    ]
+  },
+  {
     "version": "1.5.2",
     "buildNumber": 11,
     "releaseTarget": "android",
