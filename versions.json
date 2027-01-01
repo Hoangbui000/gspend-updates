@@ -1,5 +1,17 @@
 [
   {
+    "version": "1.5.4",
+    "buildNumber": 13,
+    "releaseTarget": "android",
+    "releaseDate": "2027-01-01",
+    "releaseNotes": [
+      "Các bản cập nhật tiếp theo được tải qua GZone. Đăng nhập và liên kết thiết bị một lần với tài khoản đã được quản trị chính cấp quyền cập nhật GSpend."
+    ],
+    "downloadUrl": "https://github.com/Hoangbui000/gspend-updates/releases/download/v1.5.4/GSpend-v1.5.4.apk",
+    "sha256": "708d55c3f1557382235b428fa46167e8ec740a421e7d9855014d0c8e11019024",
+    "apkSizeBytes": 2184713
+  },
+  {
     "version": "1.5.3",
     "buildNumber": 12,
     "releaseTarget": "android",
